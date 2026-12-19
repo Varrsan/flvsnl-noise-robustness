@@ -1,4 +1,4 @@
-# Budget and Allocation in Target-Side Losses for Learning with Label Noise
+# Budget and Allocation: Why Adaptive and Uniform Label Smoothing Perform Alike under Label Noise
 
 Code, experiment runners, analysis scripts, and the 605-run cache (`runs.json`) for reproducing the experiments, tables, and figures in the paper.
 
